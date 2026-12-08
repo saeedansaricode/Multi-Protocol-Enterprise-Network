@@ -17,7 +17,7 @@ implemented in this project.
 ```{=html}
 <p align="center">
 ```
-`<img src="network-topology" alt="Enterprise Network Topology" width="100%">`{=html}
+`<img src="network-topology.png" alt="Enterprise Network Topology" width="100%">`{=html}
 ```{=html}
 </p>
 ```
